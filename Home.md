@@ -1,1 +1,1 @@
-[Extremely rough first draft.](https://www.evernote.com/shard/s133/sh/e241bb0c-5f8a-4402-943c-8bb29d16e790/47ae267bb1f6f54bc0be7d7d45d936c1)
+[***Extremely rough*** first architecture draft.](https://www.evernote.com/shard/s133/sh/e241bb0c-5f8a-4402-943c-8bb29d16e790/47ae267bb1f6f54bc0be7d7d45d936c1)
